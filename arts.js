@@ -1,5 +1,6 @@
 // 작업물 그림. 테이블 카드·주문 화면·사장님 화면은 오더담이 직접 그린 그림이고,
 // 포우즈는 실제 사이트(paws-neighborhood-life…chatgpt.site) 화면을 캡처한 이미지다.
+// with·ZEROZ·전남열쇠도 실제 사이트 첫 화면을 캡처한 이미지다.
 // SONO는 화면 파일이 없어 화면 구성을 설명하는 그림으로 그린다.
 (() => {
   const PHONE_MENU = `
@@ -51,6 +52,15 @@
     'paws-m2': () => `<img src="assets/work/paws-mobile.jpg" alt="" style="object-position:50% 78%">`,
     'paws-d': () => `<img src="assets/work/paws-desktop.jpg" alt="" style="object-position:50% 0">`,
     'paws-d2': () => `<img src="assets/work/paws-desktop.jpg" alt="" style="object-position:86% 34%">`,
+    'with-d': () => `<img src="assets/work/with-desktop.jpg" alt="" loading="lazy" decoding="async">`,
+    'with-d2': () => `<img src="assets/work/with-desktop.jpg" alt="" loading="lazy" decoding="async" style="object-position:12% 50%">`,
+    'with-m': () => `<img src="assets/work/with-mobile.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 100%">`,
+    'zeroz-d': () => `<img src="assets/work/zeroz-desktop.jpg" alt="" loading="lazy" decoding="async">`,
+    'zeroz-d2': () => `<img src="assets/work/zeroz-desktop.jpg" alt="" loading="lazy" decoding="async" style="object-position:0 100%">`,
+    'zeroz-m': () => `<img src="assets/work/zeroz-mobile.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 0">`,
+    'lock-d': () => `<img src="assets/work/lock-desktop.jpg" alt="" loading="lazy" decoding="async">`,
+    'lock-d2': () => `<img src="assets/work/lock-desktop.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 60%">`,
+    'lock-m': () => `<img src="assets/work/lock-mobile.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 0">`,
     // 상세 패널용 큰 장면
     'tap': () => `<img class="pn-img" src="assets/work/nfc-cafe.jpg" alt="" decoding="async">`,
     'thinker': () => `<img class="pn-img" src="assets/work/nfc-thinker.jpg" alt="" loading="lazy" decoding="async">`,

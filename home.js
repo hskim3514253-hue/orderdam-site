@@ -16,22 +16,22 @@
   const E1 = bezier(.16, 1, .3, 1);       // 원본에서 쓰는 감속 곡선
   const EIO = bezier(.65, 0, .35, 1);
 
-  // ── 작업물 데이터 (실제 작업물 3개)
+  // ── 작업물 데이터 (실제 작업물 6개)
   const P = [
     { id: 'to', no: '01', name: '오더담 테이블 오더', sn: '테이블 오더', tags: '외식, 주문·결제', svc: '기획, 디자인, 웹·앱 개발, 운영', href: 'table-order.html' },
     { id: 'sono', no: '02', name: 'SONO', tags: '웹소설, 글쓰기 도구', svc: '기획, 디자인, 웹 개발, 운영', href: '#sono' },
     { id: 'paws', no: '03', name: '포우즈 Paws', tags: '반려동물, 장소 찾기', svc: '기획, 디자인, 웹 개발', href: 'https://paws-neighborhood-life.hskim3514253.chatgpt.site', ext: true },
+    { id: 'with', no: '04', name: 'with 위드', sn: 'with', tags: '웨딩, 청첩장·축의금 장부', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://with-wedding-yjch.onrender.com', ext: true },
+    { id: 'zeroz', no: '05', name: 'ZEROZ', tags: '의류, 쇼핑몰', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://zeroz-shop.onrender.com', ext: true },
+    { id: 'lock', no: '06', name: '전남열쇠', tags: '도어락 설치, 회사 홈페이지', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://jeonnamlock.com', ext: true },
   ];
-  // 줄에 놓이는 순서: 작업물 1·2·3이 네 번 반복되고, 매번 다른 그림을 쓴다. [작업물, 그림, 가로세로비]
-  // 흑백 사진(photo:파일번호:위치)은 각 작업의 분위기를 보여 주는 사진이다 — 작업물 수는 그대로 3개
+  // 줄에 놓이는 순서: 작업물 여섯 개가 차례로 돌고, 매번 다른 그림을 쓴다. [작업물, 그림, 가로세로비]
+  // 흑백 사진(photo:파일번호:위치)은 각 작업의 분위기를 보여 주는 사진이다 — 작업물 수는 그대로 6개
   const STRIP = [
-    [0, 'nfc-cafe', 1.59], [1, 'photo:d183:50% 50%', 1.3], [2, 'paws-m', .7],
-    [0, 'photo:c141:35% 55%', .8], [1, 'sono-notes', .82], [2, 'photo:767:50% 50%', 1.5],
-    [0, 'phone-menu', .8], [1, 'photo:c822:30% 50%', 1], [2, 'photo:190:50% 50%', .75],
-    [0, 'photo:c167:62% 55%', 1.4], [1, 'sono-graph', 1.2], [2, 'paws-d', 1.6],
-    [0, 'photo:m61714648:60% 70%', .7], [1, 'photo:d204:50% 50%', 1.25], [2, 'photo:606:50% 60%', 1],
-    [0, 'owner', 1.3], [1, 'photo:c877:50% 50%', .85], [2, 'photo:317:50% 50%', 1.45],
-    [0, 'nfc-thinker', 1.5], [1, 'sono-type', 1.5],
+    [0, 'nfc-cafe', 1.59], [1, 'sono-notes', .82], [2, 'paws-m', .7], [3, 'with-d', 1.6], [4, 'zeroz-m', .7], [5, 'lock-d', 1.6],
+    [0, 'phone-menu', .8], [1, 'photo:d183:50% 50%', 1.3], [2, 'paws-d', 1.6], [3, 'with-m', .7], [4, 'zeroz-d', 1.6], [5, 'lock-m', .7],
+    [0, 'photo:c141:35% 55%', .8], [1, 'sono-graph', 1.2], [2, 'photo:767:50% 50%', 1.5], [3, 'with-d2', 1], [4, 'zeroz-d2', 1.3], [5, 'lock-d2', 1.2],
+    [0, 'owner', 1.3], [1, 'sono-type', 1.5],
   ];
   const N = STRIP.length;
   // 그리드 자리 [줄, 칸] — 가운데 심벌 자리는 비운다
