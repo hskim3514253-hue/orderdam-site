@@ -23,7 +23,7 @@
     { id: 'paws', no: '03', name: '포우즈 Paws', tags: '반려동물, 장소 찾기', svc: '기획, 디자인, 웹 개발', href: 'https://paws-neighborhood-life.hskim3514253.chatgpt.site', ext: true },
     { id: 'with', no: '04', name: 'with 위드', sn: 'with', tags: '웨딩, 청첩장·축의금 장부', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://with-wedding-yjch.onrender.com', ext: true },
     { id: 'zeroz', no: '05', name: 'ZEROZ', tags: '의류, 쇼핑몰', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://zeroz-shop.onrender.com', ext: true },
-    { id: 'lock', no: '06', name: '전남열쇠', tags: '도어락 설치, 회사 홈페이지', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://jeonnamlock.com', ext: true },
+    { id: 'lock', no: '06', name: '전남열쇠', tags: '웹사이트 제작, 도어락 설치 업체', svc: '기획, 디자인, 웹 개발, 운영', href: 'https://jeonnamlock.com', ext: true },
   ];
   // 줄에 놓이는 순서: 작업물 여섯 개가 차례로 돌고, 매번 다른 그림을 쓴다. [작업물, 그림, 가로세로비]
   // 흑백 사진(photo:파일번호:위치)은 각 작업의 분위기를 보여 주는 사진이다 — 작업물 수는 그대로 6개

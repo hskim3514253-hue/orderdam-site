@@ -306,6 +306,31 @@ body[data-page="about"] #about { visibility: visible; opacity: 1; transition: op
 .dt-back:hover { color: #000; }
 .dt-pos { position: fixed; z-index: 30; right: calc(50vw + var(--g)); bottom: var(--g); color: var(--grey); font-variant-numeric: tabular-nums; }
 
+/* SONO 상세: 첫 화면의 도트 만화 세 장을 정면으로 쌓고, 원래 화면처럼 글 상자를 그림 안에 둔다 */
+@font-face { font-family: "NeoDunggeunmo"; src: url(assets/fonts/neodgm.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Galmuri11"; font-weight: 700; src: url(assets/fonts/Galmuri11-Bold.woff2) format("woff2"); font-display: swap; }
+#sono-logo { position: fixed; z-index: 54; left: 50%; top: calc(50% + var(--sym-y)); margin: 0; transform: translate(-50%, -50%) scale(.9); font-family: "Galmuri11", "NeoDunggeunmo", monospace; font-weight: 700; font-size: 3.3rem; line-height: 1; letter-spacing: .04em; text-indent: .04em; color: #1a1a1a; opacity: 0; pointer-events: none; transition: opacity .4s, transform .8s var(--e1); }
+body[data-page="sono"] #sono-logo { opacity: 1; transform: translate(-50%, -50%); transition-delay: .25s; }
+.so3 { display: flex; flex-direction: column; align-items: center; gap: 1.6rem; padding: 9rem var(--g) 9rem 9.5rem; }
+.so3-card { position: relative; margin: 0; width: min(100%, 54rem); container-type: inline-size; background: #1a1a1a; border: .4rem solid #1a1a1a; }
+.so3-card img { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.so3-card figcaption { position: absolute; max-width: 62%; padding: .5em .8em; background: #fff; border: .4rem solid #1a1a1a; color: #1a1a1a; font-family: "NeoDunggeunmo", monospace; font-weight: 400; font-size: max(3cqw, 1.3rem); line-height: 1.45; letter-spacing: 0; word-break: keep-all; }
+.so3-title { position: absolute; left: 5%; top: 6%; margin: 0; font-family: "Galmuri11", "NeoDunggeunmo", monospace; font-weight: 700; font-size: 15cqw; line-height: 1; letter-spacing: .04em; color: #fff; }
+.so3-a .c1 { left: 5%; top: 32%; }
+.so3-a .c2 { right: 4%; bottom: 5%; }
+.so3-b .c1 { left: 4%; top: 13%; max-width: 50%; }
+.so3-b .c2 { right: 4%; bottom: 4%; max-width: 70%; }
+.so3-c .c1 { left: 4%; top: 6%; max-width: 44%; }
+.so3-c .c2 { right: 4%; bottom: 5%; max-width: 56%; }
+@media (max-width: 767px) {
+  .so3 { padding: 0 var(--m) 9rem; gap: 1.2rem; }
+  .so3-card figcaption { max-width: 76%; }
+  .so3-b .c1 { max-width: 56%; }
+  .so3-c .c1 { max-width: 50%; }
+  .so3-c .c2 { max-width: 66%; }
+  body[data-page="sono"] #sym, body[data-page="sono"] #sono-logo { opacity: 0; }   /* 좁은 화면에서는 심벌이 글 상자를 가린다 */
+}
+
 /* 상세 패널의 큰 그림들 */
 .pn { position: relative; width: 100%; display: grid; place-items: center; }
 .pn--cream { background: #efe6d6; aspect-ratio: 1 / 1.05; }
